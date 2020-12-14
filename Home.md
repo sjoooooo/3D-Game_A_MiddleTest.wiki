@@ -1,1 +1,8 @@
-Welcome to the 3D-Game_A_MiddleTest wiki!
+# 🕹️ 3D게임 아키텍쳐 응용
+
+## 📺 20161614 강성주
+### - OpenGL을 이용한 게임 엔진 구성 공부 및 실행
+
+## ✨ 진행 사항 WIKI
+
+#### 📗 [7주차 Wiki 정리](https://github.com/sjoooooo/3D-Game_A_MiddleTest/wiki/%EA%B2%8C%EC%9E%84-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-7%EC%A3%BC%EC%B0%A8)
